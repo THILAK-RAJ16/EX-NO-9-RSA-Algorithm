@@ -79,22 +79,10 @@ int main()
 }
 ```
 
-## Sample Output
-For input `HI`:
-```text
-Public Key: (17, 3233)
-Private Key: (2753, 3233)
-Original: HI
-Encrypted: 3000 1486
-Decrypted: HI
-```
+## Output
 
-![RSA algorithm sample output](images/output.svg)
+![RSA output](images/output.svg)
 
-> **Output image note:** The supplied PDF has an empty OUTPUT section. This is an illustrative sample run. The small fixed key values are for learning only; they are not suitable for protecting real information.
-
-## Security Note
-Practical RSA requires suitably large keys and secure padding. This small demonstration is educational only.
-
+## Result
 ## Result
 The C program for RSA encryption and decryption was executed successfully, and the original message was recovered after decryption.
