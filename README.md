@@ -84,5 +84,4 @@ int main()
 ![RSA output](images/output.svg)
 
 ## Result
-## Result
 The C program for RSA encryption and decryption was executed successfully, and the original message was recovered after decryption.
