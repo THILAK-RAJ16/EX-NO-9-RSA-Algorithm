@@ -74,3 +74,9 @@ OUTPUT
 RESULT
 Thus, the C program for RSA encryption and decryption was executed successfully, and the original message was recovered after decryption.
 ```
+
+## Sample output
+
+![Sample output](images/output.svg)
+
+*Illustrative sample run; the supplied PDF did not include an output screenshot.*
